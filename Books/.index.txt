@@ -1,0 +1,4 @@
+Systems:
+
+Computer Systems: A Programmer’s Perspective by Randal E. Bryant (CSAPP_2016.pdf)
+Structure and Interpretation of Computer Programs, 2nd ed. (sicp.pdf)
